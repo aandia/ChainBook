@@ -1,0 +1,3 @@
+timestamp,qty_sold_btc,proceeds_eur,cost_alloc_eur,realized_pnl_eur,txid,exchange,note
+2025-02-05 12:00:00,0.008,336.0,280.0,56.0,tx3,KuCoin,Venta parcial
+2025-03-10 08:00:00,0.01,426.33,374.0,52.33,tx5,KuCoin,Venta con USDT

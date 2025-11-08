@@ -1,0 +1,4 @@
+Total realized PnL (EUR): 108.33
+Open BTC qty: 0.02999000
+Open BTC total cost (EUR): 1019.00
+Average unit cost (EUR/BTC): 33977.99
